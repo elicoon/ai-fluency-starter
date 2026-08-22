@@ -1,0 +1,9 @@
+node_modules
+.next
+next-env.d.ts
+*.tsbuildinfo
+.DS_Store
+
+# Generated fresh inside the Linux devcontainer on create. Not committed so the
+# candidate never opens to a phantom cross-platform lockfile diff.
+package-lock.json

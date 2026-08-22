@@ -1,0 +1,71 @@
+[
+  {
+    "id": "4821",
+    "customerId": "cust-001",
+    "status": "open",
+    "type": "Claim denied",
+    "subject": "Appeal on denied claim #4821",
+    "openedOn": "2026-08-16",
+    "resolvedOn": null,
+    "notes": [
+      {
+        "date": "2026-08-16",
+        "author": "Agent R. Silva",
+        "text": "Customer disputes denial. Escalated to claims review."
+      },
+      {
+        "date": "2026-08-19",
+        "author": "Agent T. Nguyen",
+        "text": "Promised callback within 48h to review appeal options."
+      }
+    ]
+  },
+  {
+    "id": "4790",
+    "customerId": "cust-001",
+    "status": "resolved",
+    "type": "Billing question",
+    "subject": "Duplicate charge on July statement",
+    "openedOn": "2026-07-24",
+    "resolvedOn": "2026-07-25",
+    "notes": [
+      { "date": "2026-07-25", "author": "Agent L. Park", "text": "Refund issued for duplicate charge." }
+    ]
+  },
+  {
+    "id": "4805",
+    "customerId": "cust-001",
+    "status": "resolved",
+    "type": "Address change",
+    "subject": "Update mailing address",
+    "openedOn": "2026-08-06",
+    "resolvedOn": "2026-08-06",
+    "notes": [
+      { "date": "2026-08-06", "author": "Agent M. Cho", "text": "Address updated and confirmed with customer." }
+    ]
+  },
+  {
+    "id": "6012",
+    "customerId": "cust-003",
+    "status": "resolved",
+    "type": "Password reset",
+    "subject": "Locked out of portal",
+    "openedOn": "2026-07-10",
+    "resolvedOn": "2026-07-10",
+    "notes": [
+      { "date": "2026-07-10", "author": "Agent J. Ford", "text": "Reset link sent; customer confirmed access." }
+    ]
+  },
+  {
+    "id": "6100",
+    "customerId": "cust-003",
+    "status": "resolved",
+    "type": "Feature question",
+    "subject": "How to export reports",
+    "openedOn": "2026-07-28",
+    "resolvedOn": "2026-07-29",
+    "notes": [
+      { "date": "2026-07-29", "author": "Agent J. Ford", "text": "Walked customer through export flow." }
+    ]
+  }
+]

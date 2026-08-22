@@ -1,0 +1,33 @@
+[
+  {
+    "id": "cust-001",
+    "name": "Marcus Bellweather",
+    "accountNumber": "AC-88213",
+    "plan": "Premier Support",
+    "memberSince": "2019-03-14",
+    "messages": [
+      { "role": "customer", "text": "Hi, I'm calling again about my denied claim. This is the third time I've reached out." },
+      { "role": "agent", "text": "Thanks for your patience, Marcus. Let me pull up your account." }
+    ]
+  },
+  {
+    "id": "cust-002",
+    "name": "Dana Okafor",
+    "accountNumber": "AC-91007",
+    "plan": "Standard",
+    "memberSince": "2026-08-19",
+    "messages": [
+      { "role": "customer", "text": "Hi, I just signed up and I have a question about getting started." }
+    ]
+  },
+  {
+    "id": "cust-003",
+    "name": "Priya Ramanathan",
+    "accountNumber": "AC-77540",
+    "plan": "Standard",
+    "memberSince": "2021-11-02",
+    "messages": [
+      { "role": "customer", "text": "Hello, just following up to confirm everything from last month is closed out." }
+    ]
+  }
+]
