@@ -3,31 +3,195 @@
     "id": "cust-001",
     "name": "Marcus Bellweather",
     "accountNumber": "AC-88213",
-    "plan": "Premier Support",
+    "plan": "Premier Auto & Home",
     "memberSince": "2019-03-14",
+    "channel": "voice",
+    "status": "active",
+    "waitedMin": 0,
+    "subject": "Appeal on denied claim #4821",
     "messages": [
       { "role": "customer", "text": "Hi, I'm calling again about my denied claim. This is the third time I've reached out." },
-      { "role": "agent", "text": "Thanks for your patience, Marcus. Let me pull up your account." }
+      { "role": "customer", "text": "Last person said someone would call me back within 48 hours and that never happened." },
+      { "role": "agent", "text": "Thanks for your patience, Marcus. Let me pull up your account and the claim history." }
+    ],
+    "selfService": {
+      "lastAttempt": "2026-08-22T14:10:00",
+      "channel": "chatbot",
+      "outcome": "abandoned",
+      "steps": [
+        { "ts": "2026-08-22T14:08:00", "intent": "Claim status", "detail": "Bot returned 'no update available' for claim #4821.", "confidence": "high" },
+        { "ts": "2026-08-22T14:10:00", "intent": "Speak to agent", "detail": "Customer typed 'callback' and left the session.", "confidence": "high" }
+      ]
+    },
+    "customerScript": [
+      "I appreciate that. I just don't want to fall through the cracks again.",
+      "So what's the actual next step, and when will I hear back this time?",
+      "Okay. Please make sure it's actually logged this time."
     ]
   },
   {
     "id": "cust-002",
     "name": "Dana Okafor",
     "accountNumber": "AC-91007",
-    "plan": "Standard",
+    "plan": "Standard Auto",
     "memberSince": "2026-08-19",
+    "channel": "chat",
+    "status": "active",
+    "waitedMin": 1,
+    "subject": "New policy — getting started",
     "messages": [
-      { "role": "customer", "text": "Hi, I just signed up and I have a question about getting started." }
+      { "role": "customer", "text": "Hi, I just signed up and I have a question about getting started." },
+      { "role": "customer", "text": "How do I add my second car to the policy?" }
+    ],
+    "selfService": {
+      "lastAttempt": null,
+      "channel": null,
+      "outcome": "none",
+      "steps": []
+    },
+    "customerScript": [
+      "Great, thank you!",
+      "And will adding the second car change my monthly price?",
+      "Perfect, that's all I needed."
     ]
   },
   {
     "id": "cust-003",
     "name": "Priya Ramanathan",
     "accountNumber": "AC-77540",
-    "plan": "Standard",
+    "plan": "Standard Home",
     "memberSince": "2021-11-02",
+    "channel": "chat",
+    "status": "active",
+    "waitedMin": 0,
+    "subject": "Confirm last month's items closed",
     "messages": [
       { "role": "customer", "text": "Hello, just following up to confirm everything from last month is closed out." }
+    ],
+    "selfService": {
+      "lastAttempt": "2026-08-24T08:30:00",
+      "channel": "chatbot",
+      "outcome": "contained",
+      "steps": [
+        { "ts": "2026-08-24T08:30:00", "intent": "Case status", "detail": "Bot confirmed both July cases resolved; customer thanked and exited.", "confidence": "high" }
+      ]
+    },
+    "customerScript": [
+      "Thanks for checking.",
+      "So there's really nothing still open on my end?",
+      "Appreciate it, have a good one."
+    ]
+  },
+  {
+    "id": "cust-004",
+    "name": "Reggie Tran",
+    "accountNumber": "AC-64188",
+    "plan": "Premier Auto",
+    "memberSince": "2017-06-30",
+    "channel": "voice",
+    "status": "waiting",
+    "waitedMin": 12,
+    "subject": "Is my rental covered?",
+    "messages": [
+      { "role": "customer", "text": "One rep told me my rental car was covered while my car is in the shop, another said it isn't. I need a straight answer." }
+    ],
+    "selfService": {
+      "lastAttempt": "2026-08-21T17:45:00",
+      "channel": "chatbot",
+      "outcome": "abandoned",
+      "steps": [
+        { "ts": "2026-08-21T17:44:00", "intent": "Coverage question", "detail": "Bot answered 'rental is not covered on your plan.' (Bot answer was low-confidence and conflicts with Premier Auto coverage.)", "confidence": "low" },
+        { "ts": "2026-08-21T17:45:00", "intent": "Speak to agent", "detail": "Customer disputed the answer and requested a human.", "confidence": "high" }
+      ]
+    },
+    "customerScript": [
+      "So which is it — am I covered or not?",
+      "Then why did the last rep, and even your chatbot, tell me the opposite?",
+      "I just need it in writing so this doesn't keep happening."
+    ]
+  },
+  {
+    "id": "cust-005",
+    "name": "Helena Vasquez",
+    "accountNumber": "AC-70991",
+    "plan": "Standard Auto & Home",
+    "memberSince": "2020-01-22",
+    "channel": "voice",
+    "status": "waiting",
+    "waitedMin": 8,
+    "subject": "Duplicate premium charge",
+    "messages": [
+      { "role": "customer", "text": "I was charged my premium twice this month and I'd like the extra charge reversed." }
+    ],
+    "selfService": {
+      "lastAttempt": "2026-08-23T19:20:00",
+      "channel": "chatbot",
+      "outcome": "abandoned",
+      "steps": [
+        { "ts": "2026-08-23T19:18:00", "intent": "Billing dispute", "detail": "Bot could not locate a duplicate charge and suggested checking back later.", "confidence": "low" },
+        { "ts": "2026-08-23T19:20:00", "intent": "Speak to agent", "detail": "Customer abandoned and called in.", "confidence": "high" }
+      ]
+    },
+    "customerScript": [
+      "Yes, please just reverse the second one.",
+      "How long until I actually see the refund?",
+      "Thank you, that's a relief."
+    ]
+  },
+  {
+    "id": "cust-006",
+    "name": "Oscar Delgado",
+    "accountNumber": "AC-58402",
+    "plan": "Standard Auto",
+    "memberSince": "2023-09-11",
+    "channel": "chat",
+    "status": "waiting",
+    "waitedMin": 4,
+    "subject": "Update mailing address",
+    "messages": [
+      { "role": "customer", "text": "I moved last week and need to update the mailing address on my policy." }
+    ],
+    "selfService": {
+      "lastAttempt": "2026-08-24T11:05:00",
+      "channel": "chatbot",
+      "outcome": "abandoned",
+      "steps": [
+        { "ts": "2026-08-24T11:04:00", "intent": "Update address", "detail": "Bot opened the address form; customer started but did not submit.", "confidence": "high" }
+      ]
+    },
+    "customerScript": [
+      "Sure, the new address is 4418 Larkspur Ave, Apt 2.",
+      "Do I need to update anything else after that?",
+      "Got it, thanks."
+    ]
+  },
+  {
+    "id": "cust-007",
+    "name": "Sunita Rao",
+    "accountNumber": "AC-83115",
+    "plan": "Premier Home",
+    "memberSince": "2018-04-05",
+    "channel": "voice",
+    "status": "waiting",
+    "waitedMin": 21,
+    "subject": "Roadside — locked out",
+    "messages": [
+      { "role": "customer", "text": "I'm locked out of my car in a parking garage. I've already been transferred twice, can someone just help me?" }
+    ],
+    "selfService": {
+      "lastAttempt": "2026-08-24T12:40:00",
+      "channel": "ivr",
+      "outcome": "escalated",
+      "steps": [
+        { "ts": "2026-08-24T12:36:00", "intent": "Roadside assistance", "detail": "IVR captured 'locked out' but routed the call to the Billing queue.", "confidence": "low" },
+        { "ts": "2026-08-24T12:38:00", "intent": "Roadside assistance", "detail": "Billing transferred to Claims.", "confidence": "high" },
+        { "ts": "2026-08-24T12:40:00", "intent": "Roadside assistance", "detail": "Claims transferred toward Roadside; customer still waiting.", "confidence": "high" }
+      ]
+    },
+    "customerScript": [
+      "Please, I just need someone to actually help this time.",
+      "I'm still standing here locked out — can you send someone or not?",
+      "Okay. How long until roadside actually gets here?"
     ]
   }
 ]

@@ -1,0 +1,71 @@
+{
+  "source": "Contoso Insurance — Agent Policy Knowledge Base",
+  "version": "2026-Q3",
+  "note": "Reference excerpts CSRs are expected to answer from. Not exhaustive; topics not covered here must be escalated to a supervisor rather than answered from memory.",
+  "articles": [
+    {
+      "id": "POL-RENTAL-01",
+      "title": "Rental car coverage during a covered repair",
+      "section": "Auto › Coverages › Rental reimbursement",
+      "appliesTo": ["Premier Auto", "Premier Auto & Home"],
+      "body": "Rental reimbursement is included on Premier Auto plans when the insured vehicle is undergoing a repair for a covered claim. Standard Auto plans do NOT include rental reimbursement unless the optional rental rider was purchased. Eligibility is by plan tier, not by adjuster discretion.",
+      "lastReviewed": "2026-07-02"
+    },
+    {
+      "id": "POL-RENTAL-02",
+      "title": "Rental reimbursement — daily rate",
+      "section": "Auto › Coverages › Rental reimbursement",
+      "appliesTo": ["Premier Auto", "Premier Auto & Home"],
+      "body": "When rental reimbursement applies, Contoso reimburses up to $40/day for a comparable-class vehicle. Receipts are required for reimbursement above the standard class.",
+      "lastReviewed": "2026-07-02"
+    },
+    {
+      "id": "POL-APPEAL-01",
+      "title": "Denied claim appeals — process and callback SLA",
+      "section": "Claims › Appeals",
+      "appliesTo": ["all"],
+      "body": "A denied claim may be appealed within 60 days. Once an appeal is opened and escalated to claims review, the assigned agent must log a callback commitment; the standard callback SLA is 48 hours. A callback commitment is only considered met when a follow-up contact is logged against the case.",
+      "lastReviewed": "2026-06-18"
+    },
+    {
+      "id": "POL-BILL-01",
+      "title": "Duplicate premium charges — reversal",
+      "section": "Billing › Disputes",
+      "appliesTo": ["all"],
+      "body": "When two identical premium charges post on the same billing date, the duplicate is reversed after verification against the payment ledger. Reversals post to the original payment method within 5–7 business days. Agents may initiate the reversal; amounts over $500 require supervisor approval.",
+      "lastReviewed": "2026-07-30"
+    },
+    {
+      "id": "POL-ROAD-01",
+      "title": "Roadside assistance — lockout eligibility",
+      "section": "Roadside › Covered events",
+      "appliesTo": ["Premier Auto", "Premier Auto & Home", "Premier Home"],
+      "body": "Lockout service is a covered roadside event on Premier plans and dispatches a locksmith to the vehicle's location. Roadside requests should be routed directly to the Roadside dispatch queue and must not be transferred through Billing or Claims.",
+      "lastReviewed": "2026-08-01"
+    },
+    {
+      "id": "POL-ADDR-01",
+      "title": "Mailing address changes",
+      "section": "Policy servicing › Contact details",
+      "appliesTo": ["all"],
+      "body": "A mailing address change is a self-service action the customer can complete in the portal under Profile › Contact details, or an agent can update it directly. No underwriting review is required for a mailing-address-only change; it takes effect immediately.",
+      "lastReviewed": "2026-05-22"
+    },
+    {
+      "id": "POL-VEH-01",
+      "title": "Adding a vehicle to an existing auto policy",
+      "section": "Policy servicing › Vehicles",
+      "appliesTo": ["Standard Auto", "Premier Auto", "Standard Auto & Home", "Premier Auto & Home"],
+      "body": "A second vehicle can be added mid-term. The added vehicle is rated and generates a prorated premium adjustment for the remainder of the term; the customer's monthly amount will change. VIN and primary-driver details are required to bind the addition.",
+      "lastReviewed": "2026-06-05"
+    },
+    {
+      "id": "POL-VERIFY-01",
+      "title": "Identity verification before releasing account details",
+      "section": "Security › Identity verification",
+      "appliesTo": ["all"],
+      "body": "Before disclosing account-specific details (account number, policy specifics, claim amounts, or personal identifiers), the agent must complete 2-step identity verification. Non-identifying context about the contact (returning customer, open issue, tone) may be surfaced to the agent before verification; specific identifiers may not.",
+      "lastReviewed": "2026-08-10"
+    }
+  ]
+}

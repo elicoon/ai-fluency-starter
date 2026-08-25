@@ -1,6 +1,8 @@
+import "./globals.css";
+
 export const metadata = {
-  title: "Contact Center Prototype",
-  description: "AI Fluency Interview starter",
+  title: "Contact Center Workspace",
+  description: "Agent desktop for Contoso Insurance customer support",
 };
 
 export default function RootLayout({
@@ -9,8 +11,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en">
-      <body style={{ margin: 0, fontFamily: "system-ui, -apple-system, sans-serif" }}>
+    <html lang="en" suppressHydrationWarning>
+      <body className="font-sans" suppressHydrationWarning>
         {children}
       </body>
     </html>

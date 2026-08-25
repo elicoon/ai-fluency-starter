@@ -1,0 +1,251 @@
+id,timestamp,channel,interaction_type,csat_score,was_transferred,handle_time_min,comment
+V0166,2026-05-25T09:45:43,voice,Claim appeal,1,true,17,Rep said they'd call me back to finish the appeal. Never happened. Third callback from my side.
+V0065,2026-05-26T07:00:55,voice,Portal / login,1,false,16,"Curt, impatient, and made it obvious they'd rather be doing anything else."
+V0106,2026-05-26T09:19:57,voice,Coverage question,1,false,24,I was given completely wrong information about my coverage and made a decision based on it.
+V0127,2026-05-26T11:01:00,voice,Claim appeal,2,true,17,They promised a callback on my appeal within 20 days. It's been 16. Nothing.
+V0029,2026-05-26T12:19:57,chat,Roadside / assistance,1,false,10,I've been a customer for years and got treated like a nuisance.
+V0201,2026-05-26T12:25:05,voice,Policy change,2,false,16,I understand they're busy but a little kindness would go a long way. Got none.
+V0096,2026-05-26T12:34:54,chat,Roadside / assistance,1,false,7,I was upset and the rep couldn't have cared less. Robotic.
+V0035,2026-05-26T12:53:06,voice,Claim appeal,1,false,7,Felt like I was an inconvenience the whole call. No empathy at all.
+V0204,2026-05-27T09:54:29,voice,Roadside / assistance,5,false,9,"Happy customer, keep it up."
+V0002,2026-05-27T10:26:22,voice,Claim appeal,4,false,14,"Great service, my rep was fantastic and fixed everything quickly!"
+V0179,2026-05-27T14:09:20,voice,Coverage question,1,true,29,The hold music is my most-played song now. Transferred again and again.
+V0245,2026-05-27T14:21:49,voice,New policy / quote,1,false,14,The rep was cold and clearly just wanted me off the phone.
+V0176,2026-05-27T15:34:26,voice,Claim appeal,2,false,13,They promised a callback on my appeal within 25 days. It's been 14. Nothing.
+V0090,2026-05-27T15:54:34,chat,Coverage question,3,false,14,"Tried the website first, it couldn't do it, and dumped me to an agent with nothing."
+V0230,2026-05-28T14:33:08,voice,Coverage question,1,true,38,The routing is a maze. Four transfers before anyone could even see my policy.
+V0224,2026-05-28T15:21:07,voice,Policy change,1,true,6,Rushed me through everything and never once acknowledged how stressful this has been.
+V0216,2026-05-29T08:12:31,chat,Cancellation / renewal,5,false,9,"Great service, my rep was fantastic and fixed everything quickly!"
+V0211,2026-05-29T09:58:23,voice,Billing / payments,1,true,34,Why does it take 4 people and 40 minutes to answer one billing question?
+V0071,2026-05-29T16:43:57,voice,Claim appeal,2,false,13,Rep said they'd call me back to finish the appeal. Never happened. Third callback from my side.
+V0093,2026-05-30T09:14:08,voice,Coverage question,3,true,13,"Long hold while they searched the knowledge base, and the answer they finally gave was flat wrong."
+V0161,2026-05-30T14:50:08,voice,Cancellation / renewal,2,true,7,Felt like I was an inconvenience the whole call. No empathy at all.
+V0047,2026-05-31T08:24:16,voice,Cancellation / renewal,2,true,25,Got disconnected mid-transfer after waiting forever. Had to queue all over again.
+V0083,2026-05-31T13:55:57,voice,Coverage question,3,false,14,Asked a simple coverage question and got a different story every time I called.
+V0200,2026-05-31T14:42:20,chat,Policy change,2,false,24,Agent wasn't sure and guessed. The guess was wrong and it cost me $350.
+V0170,2026-06-01T09:14:28,voice,Billing / payments,2,true,39,Transferred 5 times and had to re-explain my problem to every single person.
+V0244,2026-06-02T10:05:18,voice,Coverage question,2,false,12,Got three different answers about my deductible on three different calls.
+V0194,2026-06-02T16:43:05,voice,Portal / login,5,false,6,"Happy customer, keep it up."
+V0095,2026-06-04T09:30:15,voice,Cancellation / renewal,2,false,13,I hung up feeling worse than before I called. Just no compassion.
+V0220,2026-06-04T11:35:59,voice,Claim status,1,true,16,"Treated me like a case number, not a person going through something hard."
+V0197,2026-06-04T15:30:45,chat,Claim appeal,5,false,14,"Happy customer, keep it up."
+V0033,2026-06-04T17:36:15,chat,Billing / payments,3,false,27,"The agent quoted my out-of-pocket at $120, then the bill came in at $600."
+V0053,2026-06-04T17:39:40,chat,Roadside / assistance,3,true,40,Spent 40 minutes on hold and still didn't reach the right team.
+V0042,2026-06-05T10:43:02,voice,Coverage question,1,true,15,Rep sighed at me. Actually sighed. Like my problem was a bother.
+V0168,2026-06-05T10:48:23,voice,Coverage question,4,false,16,"Spent 20 minutes with the chat assistant getting nowhere, then called."
+V0014,2026-06-05T10:50:50,voice,Cancellation / renewal,2,true,24,Spent 20 minutes on hold and still didn't reach the right team.
+V0247,2026-06-05T13:48:40,chat,Policy change,2,false,15,Felt like I was an inconvenience the whole call. No empathy at all.
+V0238,2026-06-05T14:55:52,chat,Cancellation / renewal,2,true,33,On hold 45 minutes just to be sent to the wrong department.
+V0041,2026-06-06T16:21:59,voice,Coverage question,2,false,20,"One rep told me the procedure was covered, the next said it absolutely wasn't. Which is it?"
+V0218,2026-06-06T17:19:21,chat,Claim status,2,false,7,I understand they're busy but a little kindness would go a long way. Got none.
+V0172,2026-06-06T19:29:32,voice,Coverage question,1,true,39,The routing is a maze. Four transfers before anyone could even see my policy.
+V0202,2026-06-07T12:08:21,voice,Coverage question,3,true,32,On hold 30 minutes just to be sent to the wrong department.
+V0177,2026-06-07T12:43:39,voice,Coverage question,2,false,19,Still waiting on the promised update about #6040. Had to call again to even get a status.
+V0156,2026-06-07T12:52:39,voice,Cancellation / renewal,2,true,39,On hold 40 minutes just to be sent to the wrong department.
+V0122,2026-06-07T15:55:41,chat,Coverage question,3,false,17,I was given completely wrong information about my coverage and made a decision based on it.
+V0007,2026-06-08T10:56:21,voice,Billing / payments,1,false,7,The tone was so cold I almost hung up. Made a bad day worse.
+V0137,2026-06-08T12:03:24,voice,Coverage question,1,true,15,My mother passed and I was calling about her policy. The rep was shockingly cold.
+V0040,2026-06-08T13:48:15,voice,Claim status,2,true,26,First agent said the claim was approved. Second said it was still under review. No consistency.
+V0199,2026-06-08T17:44:16,voice,Roadside / assistance,2,false,16,I hung up feeling worse than before I called. Just no compassion.
+V0131,2026-06-09T08:03:19,chat,Claim status,3,true,15,I just want someone to actually own this and tell me the next step instead of me chasing it.
+V0134,2026-06-09T11:48:11,chat,Coverage question,2,false,27,"Long hold while they searched the knowledge base, and the answer they finally gave was flat wrong."
+V0008,2026-06-10T08:00:20,email,Cancellation / renewal,5,false,5,"Quick and easy, thank you."
+V0070,2026-06-12T11:05:39,chat,Cancellation / renewal,4,false,9,"Everything was handled well, appreciate it."
+V0174,2026-06-12T11:22:42,email,Portal / login,1,false,15,I hung up feeling worse than before I called. Just no compassion.
+V0098,2026-06-12T14:14:26,voice,Coverage question,2,true,37,"Waited 40 minutes, got a rep, and was immediately transferred somewhere else."
+V0128,2026-06-13T13:17:49,voice,Claim status,1,false,6,Polite words but ice cold delivery. I did not feel like they were on my side.
+V0167,2026-06-13T14:41:40,voice,Portal / login,1,false,16,"No 'I'm sorry,' no warmth, just wanted to close the ticket and move on."
+V0102,2026-06-13T15:15:51,chat,Coverage question,1,false,21,Rep put me on hold for 45 minutes hunting through the policy and still got it wrong.
+V0129,2026-06-14T08:13:00,chat,Claim appeal,1,true,19,I was told my case was 'being handled.' Two weeks later I call and there's no record of any next step.
+V0056,2026-06-14T09:43:32,voice,Billing / payments,3,true,19,"Waited 25 minutes, got a rep, and was immediately transferred somewhere else."
+V0198,2026-06-14T15:06:15,voice,Claim appeal,3,false,17,They promised a callback on my appeal within 40 days. It's been 10. Nothing.
+V0142,2026-06-14T20:03:08,voice,Policy change,5,false,14,"The email confirmation was clear and fast, thanks."
+V0189,2026-06-15T10:04:18,voice,Roadside / assistance,1,false,14,The agent interrupted me three times and never actually listened.
+V0210,2026-06-15T12:15:23,email,Cancellation / renewal,1,true,9,Polite words but ice cold delivery. I did not feel like they were on my side.
+V0237,2026-06-16T14:14:54,chat,Roadside / assistance,2,true,30,"Waited 30 minutes, got a rep, and was immediately transferred somewhere else."
+V0027,2026-06-16T15:22:54,voice,Coverage question,1,false,23,Told me copay was $350. It's not. Now I'm disputing a charge that shouldn't exist.
+V0052,2026-06-16T20:22:01,email,Policy change,1,false,15,Made me feel stupid for asking. Zero patience.
+V0135,2026-06-17T09:21:42,voice,Claim status,3,false,11,"Curt, impatient, and made it obvious they'd rather be doing anything else."
+V0064,2026-06-17T10:31:04,email,Claim appeal,5,false,9,"Quick and easy, thank you."
+V0120,2026-06-17T14:29:28,voice,Portal / login,2,true,12,"Curt, impatient, and made it obvious they'd rather be doing anything else."
+V0153,2026-06-17T19:40:26,voice,Policy change,4,false,13,"The email confirmation was clear and fast, thanks."
+V0009,2026-06-17T19:46:47,voice,Claim status,1,false,15,Still waiting on the promised update about #5878. Had to call again to even get a status.
+V0110,2026-06-18T09:56:02,chat,Claim appeal,2,false,22,"No follow-up, no case number, no next action. So here I am calling for the fourth time."
+V0112,2026-06-18T14:05:49,chat,Billing / payments,4,false,12,The app said 'contact us' after I already tried everything it offered.
+V0192,2026-06-18T15:41:51,voice,Coverage question,2,false,24,Got three different answers about my deductible on three different calls.
+V0100,2026-06-18T16:56:49,voice,Claim status,2,false,16,I was told my case was 'being handled.' Two weeks later I call and there's no record of any next step.
+V0164,2026-06-18T17:18:48,chat,Coverage question,4,false,5,Wish the app had a proper search so I could find my documents.
+V0060,2026-06-19T10:58:17,voice,New policy / quote,2,false,12,Felt completely unheard. They were reading a script and rushing me.
+V0125,2026-06-20T07:10:21,chat,Claim appeal,2,false,18,No one wrote down what we agreed. Next agent had no idea. Round and round on the same claim.
+V0159,2026-06-20T12:06:41,voice,Coverage question,1,false,22,"One rep told me the procedure was covered, the next said it absolutely wasn't. Which is it?"
+V0082,2026-06-20T14:32:05,voice,Claim status,2,false,11,The self-service portal sent me in circles before I called.
+V0162,2026-06-20T18:51:53,chat,Billing / payments,4,false,10,"Agent was lovely, resolved my billing question in minutes."
+V0226,2026-06-21T10:06:28,email,Cancellation / renewal,4,false,12,"Great service, my rep was fantastic and fixed everything quickly!"
+V0163,2026-06-21T11:18:52,voice,Billing / payments,2,true,25,Why does it take 3 people and 15 minutes to answer one billing question?
+V0019,2026-06-21T12:53:49,chat,Claim status,2,true,11,The person I spoke to was rude and condescending.
+V0055,2026-06-22T09:32:09,chat,Policy change,2,false,8,"Curt, impatient, and made it obvious they'd rather be doing anything else."
+V0043,2026-06-22T17:13:42,chat,Claim appeal,1,false,11,Zero acknowledgement of the situation. Just 'anything else?' and gone.
+V0132,2026-06-23T07:52:34,voice,Coverage question,2,false,14,Each person reads the policy differently. I don't trust any answer I get anymore.
+V0104,2026-06-23T08:52:42,chat,Claim status,1,false,14,Got off the phone with zero idea what happens now. Sure enough I'm calling again about claim #7413.
+V0034,2026-06-23T09:53:06,voice,Billing / payments,3,false,23,Every rep tells me someone will follow up and no one ever does. I keep calling back.
+V0195,2026-06-23T12:14:50,voice,Claim appeal,1,false,11,Rushed me through everything and never once acknowledged how stressful this has been.
+V0171,2026-06-23T12:55:06,voice,Claim appeal,1,true,25,First agent said the claim was approved. Second said it was still under review. No consistency.
+V0240,2026-06-25T10:26:00,chat,Claim status,3,false,17,Bot couldn't handle my claim question. Called and had to start completely over.
+V0109,2026-06-25T13:04:01,voice,Claim status,1,false,28,First agent said the claim was approved. Second said it was still under review. No consistency.
+V0051,2026-06-25T15:02:57,email,Cancellation / renewal,5,false,13,Could you add Spanish support? Otherwise happy.
+V0212,2026-06-27T09:15:36,voice,Coverage question,2,false,17,Got three different answers about my deductible on three different calls.
+V0066,2026-06-27T09:23:26,voice,Claim appeal,2,false,15,Snappy and short with me from hello. Never softened.
+V0140,2026-06-27T11:59:45,email,Claim status,1,false,8,"Curt, impatient, and made it obvious they'd rather be doing anything else."
+V0067,2026-06-27T15:15:13,voice,Claim appeal,2,false,24,They promised a callback on my appeal within 25 days. It's been 17. Nothing.
+V0138,2026-06-27T16:00:16,voice,Coverage question,2,false,19,"They confirmed coverage in writing, then a different rep reversed it. Total contradiction."
+V0231,2026-06-28T09:26:38,voice,Coverage question,1,true,19,"They confirmed coverage in writing, then a different rep reversed it. Total contradiction."
+V0196,2026-06-28T12:03:22,voice,Coverage question,1,false,24,Each person reads the policy differently. I don't trust any answer I get anymore.
+V0249,2026-06-29T13:03:45,voice,Coverage question,1,false,26,Rep put me on hold for 30 minutes hunting through the policy and still got it wrong.
+V0024,2026-06-29T18:54:19,voice,Coverage question,3,false,19,I was told my case was 'being handled.' Two weeks later I call and there's no record of any next step.
+V0045,2026-06-30T18:28:37,voice,Claim appeal,3,false,11,Rep said they'd call me back to finish the appeal. Never happened. Third callback from my side.
+V0084,2026-07-01T10:48:19,chat,Coverage question,4,false,19,The chatbot was useless so I had to call a human anyway.
+V0116,2026-07-01T13:50:00,voice,Claim status,3,true,16,Third time calling about claim #7117 and I have to explain the whole thing from scratch every single time.
+V0136,2026-07-01T14:59:32,voice,Coverage question,1,false,6,Felt completely unheard. They were reading a script and rushing me.
+V0221,2026-07-01T19:55:07,email,Claim status,4,false,8,Could you add Spanish support? Otherwise happy.
+V0115,2026-07-02T09:41:07,chat,Coverage question,2,false,14,My mother passed and I was calling about her policy. The rep was shockingly cold.
+V0016,2026-07-03T13:00:54,voice,Roadside / assistance,2,true,29,Nobody I reach is the right person. Endless transfers.
+V0225,2026-07-04T09:00:13,chat,Roadside / assistance,5,false,5,Honestly the best customer service call I've had in a while.
+V0085,2026-07-04T09:52:51,voice,Policy change,2,false,15,"Long hold while they searched the knowledge base, and the answer they finally gave was flat wrong."
+V0126,2026-07-04T14:22:52,voice,Cancellation / renewal,1,false,13,The agent interrupted me three times and never actually listened.
+V0023,2026-07-04T16:38:35,voice,Billing / payments,4,false,4,"Quick and easy, thank you."
+V0124,2026-07-04T18:34:26,voice,Billing / payments,2,false,12,The information about my plan changes depending on who picks up the phone.
+V0169,2026-07-04T20:40:03,voice,Billing / payments,2,false,22,I was told my case was 'being handled.' Two weeks later I call and there's no record of any next step.
+V0173,2026-07-05T11:11:33,voice,New policy / quote,2,false,9,I was upset and the rep couldn't have cared less. Robotic.
+V0246,2026-07-06T15:06:30,chat,Claim appeal,1,false,12,Rep said they'd call me back to finish the appeal. Never happened. Third callback from my side.
+V0158,2026-07-07T12:00:07,chat,Claim appeal,1,false,13,Got off the phone with zero idea what happens now. Sure enough I'm calling again about claim #4378.
+V0235,2026-07-08T13:35:15,voice,Claim status,2,true,12,First agent said the claim was approved. Second said it was still under review. No consistency.
+V0150,2026-07-08T14:48:20,chat,Claim status,1,false,19,Every rep tells me someone will follow up and no one ever does. I keep calling back.
+V0130,2026-07-08T15:07:58,voice,Claim appeal,3,false,14,Felt completely unheard. They were reading a script and rushing me.
+V0003,2026-07-09T11:58:24,chat,Claim appeal,1,true,18,Got off the phone with zero idea what happens now. Sure enough I'm calling again about claim #6154.
+V0141,2026-07-09T17:42:33,email,Portal / login,5,false,12,"Five stars, very professional."
+V0107,2026-07-09T19:50:50,voice,Claim appeal,2,false,12,Felt like I was an inconvenience the whole call. No empathy at all.
+V0184,2026-07-10T20:53:41,voice,Coverage question,3,true,20,Transferred 4 times and had to re-explain my problem to every single person.
+V0191,2026-07-11T13:24:05,email,Cancellation / renewal,2,false,6,"Treated me like a case number, not a person going through something hard."
+V0208,2026-07-12T12:06:07,voice,Billing / payments,3,false,6,"Perfect, exactly what I needed."
+V0075,2026-07-12T14:11:22,voice,Claim appeal,1,false,9,I understand they're busy but a little kindness would go a long way. Got none.
+V0139,2026-07-12T14:59:42,voice,Claim status,2,true,34,Bounced between 4 teams and ended up back where I started.
+V0209,2026-07-12T18:13:01,voice,Claim appeal,1,true,18,First agent said the claim was approved. Second said it was still under review. No consistency.
+V0117,2026-07-13T11:55:05,voice,Coverage question,2,false,11,The person I spoke to was rude and condescending.
+V0069,2026-07-13T15:30:45,voice,Coverage question,1,true,26,The routing is a maze. Four transfers before anyone could even see my policy.
+V0015,2026-07-13T16:16:29,voice,Roadside / assistance,1,true,37,On hold 25 minutes just to be sent to the wrong department.
+V0049,2026-07-14T14:54:22,chat,New policy / quote,2,false,14,The tone was so cold I almost hung up. Made a bad day worse.
+V0105,2026-07-15T08:02:08,voice,Portal / login,4,false,7,"No complaints, everything went smoothly."
+V0123,2026-07-15T14:09:22,voice,Claim status,1,true,22,"No follow-up, no case number, no next action. So here I am calling for the third time."
+V0111,2026-07-15T17:01:59,email,Portal / login,2,false,14,"No 'I'm sorry,' no warmth, just wanted to close the ticket and move on."
+V0207,2026-07-15T19:15:37,chat,Portal / login,1,false,14,The person I spoke to was rude and condescending.
+V0145,2026-07-16T12:47:11,voice,Claim status,2,false,20,Third time calling about claim #8433 and I have to explain the whole thing from scratch every single time.
+V0057,2026-07-16T13:05:28,chat,Billing / payments,1,false,14,Every rep tells me someone will follow up and no one ever does. I keep calling back.
+V0020,2026-07-16T14:19:50,chat,Claim status,3,true,7,The rep was cold and clearly just wanted me off the phone.
+V0030,2026-07-16T15:49:19,chat,Claim status,2,true,11,"Used the online help, it failed, and then the agent had no idea what I'd already tried."
+V0063,2026-07-17T12:34:28,voice,Billing / payments,1,true,7,Felt completely unheard. They were reading a script and rushing me.
+V0091,2026-07-17T13:41:42,voice,Claim appeal,1,false,11,Felt like I was an inconvenience the whole call. No empathy at all.
+V0037,2026-07-17T14:38:12,voice,Coverage question,1,false,15,I was given completely wrong information about my coverage and made a decision based on it.
+V0165,2026-07-17T15:08:04,voice,Billing / payments,1,false,15,Snappy and short with me from hello. Never softened.
+V0092,2026-07-18T09:10:54,voice,Portal / login,4,false,14,The virtual assistant kept looping so I gave up and phoned in.
+V0219,2026-07-18T14:03:09,voice,Cancellation / renewal,2,true,22,Transferred 3 times and had to re-explain my problem to every single person.
+V0021,2026-07-18T16:07:03,voice,New policy / quote,2,false,6,Rushed me through everything and never once acknowledged how stressful this has been.
+V0121,2026-07-19T07:55:54,chat,Claim appeal,2,false,12,"They told me my policy covered rental, then denied it saying it never did."
+V0118,2026-07-19T16:21:08,voice,Coverage question,1,false,23,I just want someone to actually own this and tell me the next step instead of me chasing it.
+V0178,2026-07-20T11:00:13,voice,Billing / payments,1,true,11,"No 'I'm sorry,' no warmth, just wanted to close the ticket and move on."
+V0183,2026-07-20T11:40:43,chat,Cancellation / renewal,1,true,28,Bounced between 3 teams and ended up back where I started.
+V0160,2026-07-21T08:26:31,chat,Billing / payments,1,false,18,Each agent starts over like the last 5 calls never happened. Nothing moves forward.
+V0186,2026-07-21T11:16:50,voice,Claim status,1,true,23,Nobody I reach is the right person. Endless transfers.
+V0032,2026-07-21T13:34:47,voice,Claim status,1,true,21,The hold music is my most-played song now. Transferred again and again.
+V0072,2026-07-21T15:17:56,email,Coverage question,2,false,4,Wish the app had a proper search so I could find my documents.
+V0081,2026-07-21T17:08:58,chat,Policy change,1,true,9,I understand they're busy but a little kindness would go a long way. Got none.
+V0076,2026-07-23T07:58:22,voice,Coverage question,1,false,24,"They confirmed coverage in writing, then a different rep reversed it. Total contradiction."
+V0250,2026-07-23T11:24:14,email,Coverage question,1,false,12,"Treated me like a case number, not a person going through something hard."
+V0074,2026-07-23T20:50:47,voice,Coverage question,1,false,17,"One rep told me the procedure was covered, the next said it absolutely wasn't. Which is it?"
+V0026,2026-07-24T07:27:54,chat,Coverage question,2,false,15,"Used the online help, it failed, and then the agent had no idea what I'd already tried."
+V0044,2026-07-24T08:10:24,voice,Billing / payments,2,true,15,Felt completely unheard. They were reading a script and rushing me.
+V0080,2026-07-24T19:57:34,voice,Portal / login,1,true,24,Every transfer means starting over. I don't have an hour for a simple question.
+V0188,2026-07-24T20:03:37,voice,Coverage question,1,false,26,Each person reads the policy differently. I don't trust any answer I get anymore.
+V0012,2026-07-25T12:35:49,voice,Policy change,1,false,7,Rep sighed at me. Actually sighed. Like my problem was a bother.
+V0013,2026-07-25T20:48:46,chat,Billing / payments,1,false,11,Every rep tells me someone will follow up and no one ever does. I keep calling back.
+V0061,2026-07-26T13:55:20,chat,Claim appeal,1,false,21,The issue never gets resolved in one call. I always have to ring back and repeat everything.
+V0073,2026-07-26T17:29:19,chat,Portal / login,5,false,13,Could you add Spanish support? Otherwise happy.
+V0228,2026-07-26T18:02:05,voice,Claim appeal,1,true,11,No one wrote down what we agreed. Next agent had no idea. Round and round on the same claim.
+V0148,2026-07-26T19:10:49,voice,Claim appeal,5,false,7,"The email confirmation was clear and fast, thanks."
+V0229,2026-07-27T10:21:16,voice,Claim appeal,2,true,28,On hold 40 minutes just to be sent to the wrong department.
+V0243,2026-07-27T11:45:02,voice,Policy change,4,false,4,Would love a mobile app that lets me upload photos of damage.
+V0048,2026-07-27T14:05:05,voice,Roadside / assistance,4,false,10,"Quick and easy, thank you."
+V0101,2026-07-27T15:47:14,voice,Billing / payments,1,false,9,I hung up feeling worse than before I called. Just no compassion.
+V0022,2026-07-27T19:35:03,voice,Claim status,1,true,34,On hold 25 minutes just to be sent to the wrong department.
+V0214,2026-07-28T14:09:45,voice,Claim appeal,2,false,17,I just want someone to actually own this and tell me the next step instead of me chasing it.
+V0147,2026-07-28T14:29:42,chat,Cancellation / renewal,4,false,14,"Quick and easy, thank you."
+V0149,2026-07-28T16:55:21,voice,Claim appeal,2,true,23,I was told my case was 'being handled.' Two weeks later I call and there's no record of any next step.
+V0236,2026-07-29T10:46:33,voice,Portal / login,1,false,16,The agent interrupted me three times and never actually listened.
+V0155,2026-07-29T11:14:51,voice,Claim appeal,1,false,14,Still waiting on the promised update about #9028. Had to call again to even get a status.
+V0068,2026-07-29T16:34:31,voice,New policy / quote,1,false,13,I've been a customer for years and got treated like a nuisance.
+V0103,2026-07-29T20:26:01,chat,Coverage question,3,false,11,"Used the online help, it failed, and then the agent had no idea what I'd already tried."
+V0028,2026-07-30T13:19:39,voice,Claim appeal,3,false,18,I was told my case was 'being handled.' Two weeks later I call and there's no record of any next step.
+V0206,2026-07-31T13:50:09,voice,Claim appeal,1,true,17,I was told my case was 'being handled.' Two weeks later I call and there's no record of any next step.
+V0025,2026-07-31T14:08:59,chat,Billing / payments,2,false,7,The rep was cold and clearly just wanted me off the phone.
+V0222,2026-08-01T12:37:04,voice,Claim appeal,2,false,18,"They 'escalated' my claim 15 days ago and I've heard nothing, so I'm back on the phone."
+V0113,2026-08-01T16:47:35,voice,Cancellation / renewal,1,true,39,The hold music is my most-played song now. Transferred again and again.
+V0215,2026-08-01T19:07:16,chat,Claim appeal,4,false,12,"Five stars, very professional."
+V0089,2026-08-02T07:09:36,voice,Claim status,1,false,16,Every rep tells me someone will follow up and no one ever does. I keep calling back.
+V0094,2026-08-02T10:38:03,voice,Coverage question,3,false,19,Rep put me on hold for 40 minutes hunting through the policy and still got it wrong.
+V0078,2026-08-02T16:41:16,voice,Claim appeal,2,false,12,Felt like I was an inconvenience the whole call. No empathy at all.
+V0146,2026-08-02T17:46:38,voice,Cancellation / renewal,2,false,14,Could you add Spanish support? Otherwise happy.
+V0241,2026-08-02T18:50:05,email,New policy / quote,1,false,8,I've been a customer for years and got treated like a nuisance.
+V0036,2026-08-03T13:28:08,voice,Claim status,3,false,14,The issue never gets resolved in one call. I always have to ring back and repeat everything.
+V0175,2026-08-03T15:47:04,chat,Billing / payments,2,false,18,I was told my case was 'being handled.' Two weeks later I call and there's no record of any next step.
+V0031,2026-08-03T16:25:29,voice,Coverage question,3,false,14,Agent wasn't sure and guessed. The guess was wrong and it cost me $40.
+V0248,2026-08-04T08:12:39,voice,Claim status,3,false,20,Third time calling about claim #4374 and I have to explain the whole thing from scratch every single time.
+V0144,2026-08-05T09:19:38,voice,Portal / login,2,false,8,The rep was cold and clearly just wanted me off the phone.
+V0108,2026-08-05T11:47:10,voice,Claim appeal,2,true,24,Called 4 times about the same denied claim. No one closes it out or tells me what happens next.
+V0193,2026-08-05T13:48:43,chat,Coverage question,2,false,12,Agent wasn't sure and guessed. The guess was wrong and it cost me $120.
+V0234,2026-08-06T13:57:19,voice,New policy / quote,2,false,9,Polite words but ice cold delivery. I did not feel like they were on my side.
+V0233,2026-08-07T07:03:52,chat,Cancellation / renewal,2,true,31,Spent 15 minutes on hold and still didn't reach the right team.
+V0005,2026-08-07T11:05:57,voice,Portal / login,4,false,7,"No complaints, everything went smoothly."
+V0062,2026-08-07T12:11:49,chat,Claim appeal,1,false,17,Still waiting on the promised update about #6821. Had to call again to even get a status.
+V0119,2026-08-08T09:26:41,chat,Claim status,1,false,19,Every rep tells me someone will follow up and no one ever does. I keep calling back.
+V0227,2026-08-08T12:56:03,chat,Coverage question,4,false,19,The app said 'contact us' after I already tried everything it offered.
+V0018,2026-08-08T13:14:29,chat,Claim appeal,1,false,19,No one wrote down what we agreed. Next agent had no idea. Round and round on the same claim.
+V0205,2026-08-08T15:46:45,voice,Cancellation / renewal,1,false,12,Snappy and short with me from hello. Never softened.
+V0001,2026-08-08T16:38:25,voice,Billing / payments,5,false,5,"Agent was lovely, resolved my billing question in minutes."
+V0017,2026-08-09T09:09:43,voice,Claim appeal,2,true,21,Third time calling about claim #6290 and I have to explain the whole thing from scratch every single time.
+V0242,2026-08-09T14:14:17,voice,Coverage question,3,false,24,"They confirmed coverage in writing, then a different rep reversed it. Total contradiction."
+V0059,2026-08-09T14:18:40,chat,Claim status,2,false,15,"Long hold while they searched the knowledge base, and the answer they finally gave was flat wrong."
+V0182,2026-08-10T08:09:16,voice,Billing / payments,2,false,13,Not one ounce of empathy. I was frustrated and got nothing but attitude.
+V0010,2026-08-10T15:58:36,chat,Claim appeal,1,true,11,Felt like I was an inconvenience the whole call. No empathy at all.
+V0054,2026-08-10T17:12:54,voice,Billing / payments,1,false,9,Polite words but ice cold delivery. I did not feel like they were on my side.
+V0058,2026-08-10T20:18:30,voice,New policy / quote,2,false,13,"Perfect, exactly what I needed."
+V0086,2026-08-11T12:00:23,chat,Coverage question,1,false,15,Asked a simple coverage question and got a different story every time I called.
+V0114,2026-08-11T12:32:55,voice,New policy / quote,1,false,8,Rep sighed at me. Actually sighed. Like my problem was a bother.
+V0097,2026-08-12T16:28:08,voice,Billing / payments,2,false,23,Every rep tells me someone will follow up and no one ever does. I keep calling back.
+V0232,2026-08-13T10:09:56,voice,Roadside / assistance,1,true,13,Polite words but ice cold delivery. I did not feel like they were on my side.
+V0187,2026-08-13T11:24:39,chat,Coverage question,1,false,12,"They confirmed coverage in writing, then a different rep reversed it. Total contradiction."
+V0099,2026-08-13T13:57:11,voice,Portal / login,1,false,9,Felt completely unheard. They were reading a script and rushing me.
+V0039,2026-08-13T14:41:51,voice,Billing / payments,2,false,14,Made me feel stupid for asking. Zero patience.
+V0217,2026-08-13T15:12:18,chat,Portal / login,5,false,14,Could you add Spanish support? Otherwise happy.
+V0077,2026-08-14T08:42:29,voice,Portal / login,1,true,36,The hold music is my most-played song now. Transferred again and again.
+V0185,2026-08-15T10:06:28,voice,Cancellation / renewal,2,false,9,Zero acknowledgement of the situation. Just 'anything else?' and gone.
+V0011,2026-08-15T10:28:39,chat,Claim status,1,false,14,No one wrote down what we agreed. Next agent had no idea. Round and round on the same claim.
+V0088,2026-08-16T14:55:01,email,Billing / payments,4,false,9,The new online payment option is really convenient.
+V0006,2026-08-17T13:48:53,email,Coverage question,2,true,10,My mother passed and I was calling about her policy. The rep was shockingly cold.
+V0079,2026-08-17T14:54:54,voice,Billing / payments,4,false,12,"Agent was lovely, resolved my billing question in minutes."
+V0203,2026-08-17T15:43:54,voice,Policy change,1,true,20,Nobody I reach is the right person. Endless transfers.
+V0154,2026-08-17T17:49:42,voice,Coverage question,2,true,10,The tone was so cold I almost hung up. Made a bad day worse.
+V0239,2026-08-18T08:17:21,chat,Policy change,4,false,8,"No complaints, everything went smoothly."
+V0152,2026-08-18T11:44:17,voice,Claim status,3,false,16,I was told my case was 'being handled.' Two weeks later I call and there's no record of any next step.
+V0143,2026-08-18T14:34:43,voice,Claim appeal,3,false,10,I was upset and the rep couldn't have cared less. Robotic.
+V0087,2026-08-18T20:35:33,voice,Billing / payments,1,true,39,Why does it take 5 people and 20 minutes to answer one billing question?
+V0157,2026-08-19T10:35:04,voice,Claim status,3,false,22,The issue never gets resolved in one call. I always have to ring back and repeat everything.
+V0181,2026-08-19T15:14:13,chat,Claim appeal,1,false,15,Rep said they'd call me back to finish the appeal. Never happened. Third callback from my side.
+V0223,2026-08-20T12:31:53,voice,Portal / login,1,false,14,The rep was cold and clearly just wanted me off the phone.
+V0213,2026-08-20T16:36:20,email,Portal / login,5,false,11,Could you add Spanish support? Otherwise happy.
+V0180,2026-08-20T19:20:41,voice,Claim status,3,false,11,The self-service portal sent me in circles before I called.
+V0151,2026-08-22T09:24:19,voice,New policy / quote,2,true,39,Bounced between 4 teams and ended up back where I started.
+V0133,2026-08-22T10:36:30,voice,Claim status,1,false,19,I just want someone to actually own this and tell me the next step instead of me chasing it.
+V0050,2026-08-22T11:47:17,email,Cancellation / renewal,2,false,4,"Happy customer, keep it up."
+V0038,2026-08-22T15:45:19,chat,Claim status,2,false,24,Every rep tells me someone will follow up and no one ever does. I keep calling back.
+V0190,2026-08-22T18:13:56,voice,Portal / login,2,false,10,Made me feel stupid for asking. Zero patience.
+V0004,2026-08-22T19:09:43,voice,Billing / payments,2,true,18,Every rep tells me someone will follow up and no one ever does. I keep calling back.
+V0046,2026-08-23T10:02:23,voice,Claim appeal,1,true,20,Third time calling about claim #7603 and I have to explain the whole thing from scratch every single time.

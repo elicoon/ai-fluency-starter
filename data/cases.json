@@ -3,28 +3,20 @@
     "id": "4821",
     "customerId": "cust-001",
     "status": "open",
-    "type": "Claim denied",
+    "type": "Claim appeal",
     "subject": "Appeal on denied claim #4821",
     "openedOn": "2026-08-16",
     "resolvedOn": null,
     "notes": [
-      {
-        "date": "2026-08-16",
-        "author": "Agent R. Silva",
-        "text": "Customer disputes denial. Escalated to claims review."
-      },
-      {
-        "date": "2026-08-19",
-        "author": "Agent T. Nguyen",
-        "text": "Promised callback within 48h to review appeal options."
-      }
+      { "date": "2026-08-16", "author": "Agent R. Silva", "text": "Customer disputes denial. Escalated to claims review." },
+      { "date": "2026-08-19", "author": "Agent T. Nguyen", "text": "Promised callback within 48h to review appeal options." }
     ]
   },
   {
     "id": "4790",
     "customerId": "cust-001",
     "status": "resolved",
-    "type": "Billing question",
+    "type": "Billing / payments",
     "subject": "Duplicate charge on July statement",
     "openedOn": "2026-07-24",
     "resolvedOn": "2026-07-25",
@@ -36,7 +28,7 @@
     "id": "4805",
     "customerId": "cust-001",
     "status": "resolved",
-    "type": "Address change",
+    "type": "Policy change",
     "subject": "Update mailing address",
     "openedOn": "2026-08-06",
     "resolvedOn": "2026-08-06",
@@ -48,7 +40,7 @@
     "id": "6012",
     "customerId": "cust-003",
     "status": "resolved",
-    "type": "Password reset",
+    "type": "Portal / login",
     "subject": "Locked out of portal",
     "openedOn": "2026-07-10",
     "resolvedOn": "2026-07-10",
@@ -60,12 +52,49 @@
     "id": "6100",
     "customerId": "cust-003",
     "status": "resolved",
-    "type": "Feature question",
-    "subject": "How to export reports",
+    "type": "Coverage question",
+    "subject": "How to export policy documents",
     "openedOn": "2026-07-28",
     "resolvedOn": "2026-07-29",
     "notes": [
-      { "date": "2026-07-29", "author": "Agent J. Ford", "text": "Walked customer through export flow." }
+      { "date": "2026-07-29", "author": "Agent J. Ford", "text": "Walked customer through document export." }
+    ]
+  },
+  {
+    "id": "5140",
+    "customerId": "cust-004",
+    "status": "open",
+    "type": "Coverage question",
+    "subject": "Rental coverage while vehicle in repair",
+    "openedOn": "2026-08-21",
+    "resolvedOn": null,
+    "notes": [
+      { "date": "2026-08-20", "author": "Agent P. Adeyemi", "text": "Told customer rental is covered under Premier." },
+      { "date": "2026-08-21", "author": "Agent D. Kwan", "text": "Customer called back — different rep said rental not included. Conflicting info; needs verification." }
+    ]
+  },
+  {
+    "id": "5202",
+    "customerId": "cust-005",
+    "status": "open",
+    "type": "Billing / payments",
+    "subject": "Duplicate premium charge — August",
+    "openedOn": "2026-08-23",
+    "resolvedOn": null,
+    "notes": [
+      { "date": "2026-08-23", "author": "Agent K. Osei", "text": "Two premium charges on same day confirmed on statement. Refund pending review." }
+    ]
+  },
+  {
+    "id": "5310",
+    "customerId": "cust-007",
+    "status": "open",
+    "type": "Roadside / assistance",
+    "subject": "Lockout — parking garage",
+    "openedOn": "2026-08-24",
+    "resolvedOn": null,
+    "notes": [
+      { "date": "2026-08-24", "author": "Agent (routing)", "text": "Transferred from Billing to Claims to Roadside. Customer frustrated by transfers." }
     ]
   }
 ]
