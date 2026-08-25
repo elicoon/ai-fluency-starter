@@ -56,6 +56,31 @@ npm run dev
 
 Open the forwarded port **3000** — you'll land inside the active queue.
 
-**Start with [`CONTEXT.md`](./CONTEXT.md)** — a short orientation to how the app is
-wired and what's cheap vs. expensive to extend. If you're using an AI assistant, point
-it there first.
+## Project structure
+
+```
+.
+├── app/                      # The Next.js console the reps use
+│   ├── page.tsx              # Entry — redirects into the workspace
+│   ├── layout.tsx            # Root layout + global styles
+│   ├── globals.css           # Tailwind and design tokens
+│   └── conversation/
+│       └── page.tsx          # The workspace screen — wires the three surfaces together
+├── components/               # UI building blocks
+│   ├── Topbar.tsx            # Header bar
+│   ├── ConversationQueue.tsx # Left surface — the queue of waiting customers
+│   ├── ChatThread.tsx        # Center surface — the live conversation
+│   ├── Composer.tsx          # Center surface — the reply box
+│   ├── CustomerContext.tsx   # Right surface — account details + case history
+│   └── GuidedTour.tsx        # First-run in-app walkthrough overlay
+├── data/                     # Seed data the console renders
+│   ├── customers.json        # Customer accounts and the queue
+│   ├── cases.json            # Prior case history per customer
+│   └── policy.json           # Policy and coverage details
+├── evidence/                 # 90 days of research — your inputs for the exercise
+│   ├── verbatims.csv         # Free-text CSAT comments + per-interaction metadata
+│   └── telemetry.json        # Operational metrics + the self-service funnel
+├── CONTEXT.md                # Optional deeper read: how the app is wired, and what's
+│                             #   cheap vs. expensive to extend
+└── README.md                 # You're reading it
+```
