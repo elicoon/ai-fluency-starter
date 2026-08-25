@@ -5,6 +5,9 @@ reps (CSRs) use to handle live contacts. A rep sits in this console all day: a q
 of waiting customers on the left, the active conversation in the middle, and the
 customer's account and case history on the right.
 
+> **▶ [Try the live demo](https://starter-mu-one.vercel.app)** — click through the
+> console in your browser now, no setup required, while your Codespace finishes building.
+
 Alongside the app is 90 days of research on where customers are struggling. **Your
 job: read the research, decide what's most worth building for these reps, and build
 it into the console.**
