@@ -17,7 +17,7 @@ export default function Composer({
   }
 
   return (
-    <div className="border-t border-slate-200 bg-white p-3">
+    <div data-tour="composer" className="border-t border-slate-200 bg-white p-3">
       <div className="flex items-end gap-2 rounded-xl border border-slate-300 bg-white p-2 focus-within:border-brand">
         <textarea
           value={draft}
