@@ -25,7 +25,10 @@ export default function CustomerContext({
   cases: Case[];
 }) {
   return (
-    <aside className="pane-scroll w-80 shrink-0 overflow-auto border-l border-slate-200 bg-white p-4">
+    <aside
+      data-tour="context"
+      className="pane-scroll w-80 shrink-0 overflow-auto border-l border-slate-200 bg-white p-4"
+    >
       <section className="rounded-xl border border-slate-200 bg-slate-50 p-4">
         <div className="text-base font-semibold text-slate-900">
           {customer.name}
