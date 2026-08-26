@@ -34,7 +34,10 @@ export default function ConversationQueue({
   onSelect: (id: string) => void;
 }) {
   return (
-    <nav className="flex w-72 shrink-0 flex-col border-r border-slate-200 bg-white">
+    <nav
+      data-tour="queue"
+      className="flex w-72 shrink-0 flex-col border-r border-slate-200 bg-white"
+    >
       <div className="flex items-center justify-between px-4 pb-2 pt-4">
         <h2 className="text-xs font-semibold uppercase tracking-wide text-slate-500">
           Active queue
