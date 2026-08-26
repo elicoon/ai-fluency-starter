@@ -8,6 +8,7 @@ import ConversationQueue from "@/components/ConversationQueue";
 import ChatThread from "@/components/ChatThread";
 import Composer from "@/components/Composer";
 import CustomerContext from "@/components/CustomerContext";
+import GuidedTour from "@/components/GuidedTour";
 
 type Message = { role: string; text: string };
 
@@ -66,7 +67,10 @@ export default function ConversationPage() {
           onSelect={setActiveId}
         />
 
-        <main className="flex min-w-0 flex-1 flex-col bg-slate-100">
+        <main
+          data-tour="thread"
+          className="flex min-w-0 flex-1 flex-col bg-slate-100"
+        >
           <div className="flex items-center justify-between border-b border-slate-200 bg-white px-5 py-3">
             <div>
               <div className="text-sm font-semibold text-slate-900">
@@ -88,6 +92,8 @@ export default function ConversationPage() {
 
         <CustomerContext customer={customer} cases={cases} />
       </div>
+
+      <GuidedTour />
     </div>
   );
 }
