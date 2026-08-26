@@ -9,7 +9,7 @@ tell me what this app does and what's cheap to extend."*
 A Next.js (App Router) + React + Tailwind app with **one working screen** — the
 CSR conversation workspace at `/conversation` — backed by a few local JSON
 fixtures. There is no backend, no database, and no network calls. Everything you
-see renders from files in `data/`.
+see renders from files in `app-data/`.
 
 ## The screen, left to right
 
@@ -25,7 +25,7 @@ see renders from files in `data/`.
 `app/conversation/page.tsx` wires these together and holds the in-memory thread
 state. It imports the data files directly at the top.
 
-## The data (`data/`)
+## The data (`app-data/`)
 
 - **`customers.json`** — one object per customer: `id`, `name`, `accountNumber`,
   `plan`, `memberSince`, `channel`, `status`, `waitedMin`, `subject`,
@@ -53,7 +53,7 @@ hardcoded string.
 
 - **In reach** (renders or derives from the local JSON): new panels or cards;
   deriving something from a customer's `messages` / `cases` / `selfService` /
-  `policy`; summarizing or reshaping data that's already in `data/`; UI state on
+  `policy`; summarizing or reshaping data that's already in `app-data/`; UI state on
   the surfaces above.
 - **Out of reach** (upstream of this console): anything that depends on call
   routing, IVR / telephony, real-time queue assignment, live model inference, or

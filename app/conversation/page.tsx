@@ -1,8 +1,8 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import customersData from "@/data/customers.json";
-import casesData from "@/data/cases.json";
+import customersData from "@/app-data/customers.json";
+import casesData from "@/app-data/cases.json";
 import Topbar from "@/components/Topbar";
 import ConversationQueue from "@/components/ConversationQueue";
 import ChatThread from "@/components/ChatThread";

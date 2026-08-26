@@ -14,8 +14,8 @@ it into the console.**
 
 ## The exercise
 
-1. **Review the research** in `evidence/` and find where the experience breaks down
-   worst.
+1. **Review the research** in `customer-signal/` and find where the experience breaks
+   down worst.
 2. **Decide what to build** — the one improvement to this console that would help
    these reps most.
 3. **Build it** into the app, using whatever AI tools you like (Copilot, Claude,
@@ -38,7 +38,7 @@ trusting it.
 - **Customer context** — account details and prior case history for the selected
   customer.
 
-**The research (`evidence/`)** — the last 90 days of this contact center:
+**Customer signal (`customer-signal/`)** — the last 90 days of this contact center:
 
 - **`verbatims.csv`** — free-text comments customers left on post-contact CSAT
   surveys, with per-interaction metadata (channel, type, CSAT score, whether it was
@@ -54,7 +54,10 @@ npm install
 npm run dev
 ```
 
-Open the forwarded port **3000** — you'll land inside the active queue.
+Open the forwarded port **3000** — you'll land inside the active queue. **This local
+preview is where your changes show up.** The [live demo](https://starter-mu-one.vercel.app)
+linked above is a fixed hosted copy for a quick look before setup — it does **not** reflect
+edits you make here.
 
 ## Project structure
 
@@ -73,11 +76,11 @@ Open the forwarded port **3000** — you'll land inside the active queue.
 │   ├── Composer.tsx          # Center surface — the reply box
 │   ├── CustomerContext.tsx   # Right surface — account details + case history
 │   └── GuidedTour.tsx        # First-run in-app walkthrough overlay
-├── data/                     # Seed data the console renders
+├── app-data/                 # Seed data the console renders
 │   ├── customers.json        # Customer accounts and the queue
 │   ├── cases.json            # Prior case history per customer
 │   └── policy.json           # Policy and coverage details
-├── evidence/                 # 90 days of research — your inputs for the exercise
+├── customer-signal/          # 90 days of research — your inputs for the exercise
 │   ├── verbatims.csv         # Free-text CSAT comments + per-interaction metadata
 │   └── telemetry.json        # Operational metrics + the self-service funnel
 ├── CONTEXT.md                # Optional deeper read: how the app is wired, and what's
